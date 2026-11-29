@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-11-29",
+  "day": 53,
+  "scanned": 50,
+  "fired": 12,
+  "cleared": 0,
+  "symbols": []
+ },
+ {
   "date": "2026-11-28",
   "day": 52,
   "scanned": 50,
