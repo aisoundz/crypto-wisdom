@@ -1,22 +1,22 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-11-29",
- "close_date": "2026-11-28",
- "day": 53,
+ "edition_date": "2026-11-30",
+ "close_date": "2026-11-29",
+ "day": 54,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
   "scanned": 50,
-  "fired": 12,
+  "fired": 11,
   "cleared": 0,
-  "cut": 12,
+  "cut": 11,
   "unavailable": 0
  },
  "checks": [
   {
    "key": "confluence",
    "label": "Two detectors agree",
-   "fell": 12
+   "fell": 11
   },
   {
    "key": "regime",
@@ -52,6 +52,13 @@
  "cards": [],
  "cut": [
   {
+   "symbol": "HYPE",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
    "symbol": "LTC",
    "reason": "Single detector",
    "detectors": [
@@ -66,7 +73,7 @@
    ]
   },
   {
-   "symbol": "FET",
+   "symbol": "DOGE",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -80,7 +87,7 @@
    ]
   },
   {
-   "symbol": "INJ",
+   "symbol": "FET",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -94,13 +101,6 @@
    ]
   },
   {
-   "symbol": "ALGO",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
    "symbol": "WIF",
    "reason": "Single detector",
    "detectors": [
@@ -108,7 +108,7 @@
    ]
   },
   {
-   "symbol": "STX",
+   "symbol": "ALGO",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -116,13 +116,6 @@
   },
   {
    "symbol": "XTZ",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "ETC",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -137,9 +130,9 @@
   }
  ],
  "market": {
-  "btc_close": 59315.85,
-  "btc_7d": -1.28,
-  "btc_sma50": 73778.08,
+  "btc_close": 59938.8,
+  "btc_7d": -2.0,
+  "btc_sma50": 73318.64,
   "btc_uptrend": false
  },
  "record": {
@@ -153,11 +146,11 @@
    "resolved": 217,
    "avg_r": -0.7,
    "ambiguous": 0,
-   "open": 47
+   "open": 58
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-11-29T13:10:48+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-11-29.png"
+ "generated_at": "2026-11-30T13:11:08+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-11-30.png"
 }
