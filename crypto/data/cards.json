@@ -4580,5 +4580,215 @@
   "rr": 6.12,
   "size_pct": 2.6,
   "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "DOGE",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.05926,
+  "stop": 0.05073,
+  "target": 0.10589,
+  "rr": 5.47,
+  "size_pct": 3.5,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "LTC",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 43.845,
+  "stop": 37.4,
+  "target": 80.25,
+  "rr": 5.65,
+  "size_pct": 3.4,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "BCH",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 212.8,
+  "stop": 179.57,
+  "target": 366.13,
+  "rr": 4.61,
+  "size_pct": 3.2,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "NEAR",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 3.136,
+  "stop": 2.5467,
+  "target": 5.9999,
+  "rr": 4.86,
+  "size_pct": 2.7,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "SEI",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.03682,
+  "stop": 0.03103,
+  "target": 0.08667,
+  "rr": 8.61,
+  "size_pct": 3.2,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "COMP",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 17.99,
+  "stop": 16.0,
+  "target": 29.15,
+  "rr": 5.61,
+  "size_pct": 4.5,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "XTZ",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.2277,
+  "stop": 0.1866,
+  "target": 0.4002,
+  "rr": 4.2,
+  "size_pct": 2.8,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "IMX",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.09252,
+  "stop": 0.08368,
+  "target": 0.20836,
+  "rr": 13.1,
+  "size_pct": 5.2,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "PEPE",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 3.6e-06,
+  "stop": 3.16e-06,
+  "target": 5.68e-06,
+  "rr": 4.73,
+  "size_pct": 4.1,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "HYPE",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 67.96,
+  "stop": 55.74,
+  "target": 98.01,
+  "rr": 2.46,
+  "size_pct": 2.8,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "WIF",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.14039,
+  "stop": 0.11128,
+  "target": 0.28,
+  "rr": 4.8,
+  "size_pct": 2.4,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "FET",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.12296,
+  "stop": 0.10034,
+  "target": 0.27235,
+  "rr": 6.6,
+  "size_pct": 2.7,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "ENA",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.10391,
+  "stop": 0.08963,
+  "target": 0.2945,
+  "rr": 13.35,
+  "size_pct": 3.6,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-01",
+  "close_date": "2026-11-30",
+  "symbol": "ZEC",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 843.43,
+  "stop": 662.43,
+  "target": 1693.01,
+  "rr": 4.69,
+  "size_pct": 2.3,
+  "status": "open"
  }
 ]
