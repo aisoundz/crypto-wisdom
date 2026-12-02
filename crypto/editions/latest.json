@@ -1,8 +1,8 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-01",
- "close_date": "2026-11-30",
- "day": 55,
+ "edition_date": "2026-12-02",
+ "close_date": "2026-12-01",
+ "day": 56,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
@@ -87,13 +87,6 @@
    ]
   },
   {
-   "symbol": "PEPE",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
    "symbol": "ENA",
    "reason": "Single detector",
    "detectors": [
@@ -109,6 +102,20 @@
   },
   {
    "symbol": "FET",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "ARB",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "OP",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -136,13 +143,6 @@
    ]
   },
   {
-   "symbol": "IMX",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
    "symbol": "COMP",
    "reason": "Single detector",
    "detectors": [
@@ -151,9 +151,9 @@
   }
  ],
  "market": {
-  "btc_close": 59539.5,
-  "btc_7d": -2.7,
-  "btc_sma50": 72835.86,
+  "btc_close": 59626.54,
+  "btc_7d": -0.19,
+  "btc_sma50": 72310.98,
   "btc_uptrend": false
  },
  "record": {
@@ -164,14 +164,14 @@
    "open": 0
   },
   "cut": {
-   "resolved": 217,
-   "avg_r": -0.7,
+   "resolved": 223,
+   "avg_r": -0.67,
    "ambiguous": 0,
-   "open": 72
+   "open": 80
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-01T01:49:37+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-01.png"
+ "generated_at": "2026-12-02T10:44:05+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-02.png"
 }
