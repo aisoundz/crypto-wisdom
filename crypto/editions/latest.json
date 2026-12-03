@@ -1,22 +1,22 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-02",
- "close_date": "2026-12-01",
- "day": 56,
+ "edition_date": "2026-12-03",
+ "close_date": "2026-12-02",
+ "day": 57,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
   "scanned": 50,
-  "fired": 14,
+  "fired": 11,
   "cleared": 0,
-  "cut": 14,
+  "cut": 11,
   "unavailable": 0
  },
  "checks": [
   {
    "key": "confluence",
    "label": "Two detectors agree",
-   "fell": 14
+   "fell": 11
   },
   {
    "key": "regime",
@@ -52,13 +52,6 @@
  "cards": [],
  "cut": [
   {
-   "symbol": "ZEC",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
    "symbol": "HYPE",
    "reason": "Single detector",
    "detectors": [
@@ -67,13 +60,6 @@
   },
   {
    "symbol": "NEAR",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "LTC",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -115,13 +101,6 @@
    ]
   },
   {
-   "symbol": "OP",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
    "symbol": "WIF",
    "reason": "Single detector",
    "detectors": [
@@ -136,14 +115,14 @@
    ]
   },
   {
-   "symbol": "XTZ",
+   "symbol": "OP",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
    ]
   },
   {
-   "symbol": "COMP",
+   "symbol": "XTZ",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -151,9 +130,9 @@
   }
  ],
  "market": {
-  "btc_close": 59626.54,
-  "btc_7d": -0.19,
-  "btc_sma50": 72310.98,
+  "btc_close": 58856.59,
+  "btc_7d": -2.53,
+  "btc_sma50": 71826.07,
   "btc_uptrend": false
  },
  "record": {
@@ -167,11 +146,11 @@
    "resolved": 223,
    "avg_r": -0.67,
    "ambiguous": 0,
-   "open": 80
+   "open": 91
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-02T10:44:05+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-02.png"
+ "generated_at": "2026-12-03T13:11:32+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-03.png"
 }
