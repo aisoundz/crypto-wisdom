@@ -1,27 +1,27 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-05",
- "close_date": "2026-12-04",
- "day": 59,
+ "edition_date": "2026-12-06",
+ "close_date": "2026-12-05",
+ "day": 60,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
   "scanned": 50,
-  "fired": 16,
+  "fired": 37,
   "cleared": 0,
-  "cut": 16,
+  "cut": 37,
   "unavailable": 0
  },
  "checks": [
   {
    "key": "confluence",
    "label": "Two detectors agree",
-   "fell": 15
+   "fell": 27
   },
   {
    "key": "regime",
    "label": "BTC is in an uptrend",
-   "fell": 1
+   "fell": 10
   },
   {
    "key": "liquidity",
@@ -56,6 +56,79 @@
    "reason": "BTC below its 50-day average",
    "detectors": [
     "Volume expansion",
+    "Range breakout",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "XRP",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Volume expansion",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "SUI",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Volume expansion",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "XLM",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Volume expansion",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "HBAR",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Volume expansion",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "TON",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Volume expansion",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "DOT",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Volume expansion",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "SHIB",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Volume expansion",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "WIF",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Volume expansion",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "GRT",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Volume expansion",
     "Strength vs BTC"
    ]
   },
@@ -68,6 +141,13 @@
   },
   {
    "symbol": "ZEC",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "SOL",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -88,14 +168,7 @@
    ]
   },
   {
-   "symbol": "SUI",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "ADA",
+   "symbol": "LINK",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -109,14 +182,21 @@
    ]
   },
   {
-   "symbol": "XLM",
+   "symbol": "ADA",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
    ]
   },
   {
-   "symbol": "HBAR",
+   "symbol": "UNI",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "QNT",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -137,7 +217,42 @@
    ]
   },
   {
-   "symbol": "BCH",
+   "symbol": "PEPE",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "AAVE",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "ONDO",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "ICP",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "FIL",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "POL",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -151,10 +266,45 @@
    ]
   },
   {
+   "symbol": "ATOM",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "APT",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "BONK",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
    "symbol": "OP",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "SEI",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "LDO",
+   "reason": "Single detector",
+   "detectors": [
+    "Volume expansion"
    ]
   },
   {
@@ -163,12 +313,19 @@
    "detectors": [
     "Strength vs BTC"
    ]
+  },
+  {
+   "symbol": "IMX",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
   }
  ],
  "market": {
-  "btc_close": 45442.63,
-  "btc_7d": -24.08,
-  "btc_sma50": 70516.02,
+  "btc_close": 43023.47,
+  "btc_7d": -27.47,
+  "btc_sma50": 69746.49,
   "btc_uptrend": false
  },
  "record": {
@@ -179,14 +336,14 @@
    "open": 0
   },
   "cut": {
-   "resolved": 338,
-   "avg_r": -0.76,
+   "resolved": 353,
+   "avg_r": -0.75,
    "ambiguous": 0,
-   "open": 31
+   "open": 52
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-05T13:11:08+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-05.png"
+ "generated_at": "2026-12-06T13:11:05+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-06.png"
 }
