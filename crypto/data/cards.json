@@ -4931,7 +4931,9 @@
   "target": 1693.01,
   "rr": 4.69,
   "size_pct": 2.3,
-  "status": "open"
+  "status": "time",
+  "r": -0.52,
+  "resolved": "2026-12-10"
  },
  {
   "edition_date": "2026-12-02",
@@ -8298,6 +8300,67 @@
   "target": 1693.01,
   "rr": 7.91,
   "size_pct": 3.5,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-11",
+  "close_date": "2026-12-10",
+  "symbol": "XLM",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.117342,
+  "stop": 0.095832,
+  "target": 0.236942,
+  "rr": 5.56,
+  "size_pct": 2.7,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-11",
+  "close_date": "2026-12-10",
+  "symbol": "AAVE",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 90.06,
+  "stop": 70.77,
+  "target": 187.65,
+  "rr": 5.06,
+  "size_pct": 2.3,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-11",
+  "close_date": "2026-12-10",
+  "symbol": "ALGO",
+  "kind": "cut",
+  "detectors": [
+   "volume_expansion",
+   "relative_strength"
+  ],
+  "entry": 0.09631,
+  "stop": 0.07819,
+  "target": 0.14323,
+  "rr": 2.59,
+  "size_pct": 2.7,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-11",
+  "close_date": "2026-12-10",
+  "symbol": "PEPE",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 3.66e-06,
+  "stop": 2.52e-06,
+  "target": 5.68e-06,
+  "rr": 1.77,
+  "size_pct": 1.6,
   "status": "open"
  }
 ]
