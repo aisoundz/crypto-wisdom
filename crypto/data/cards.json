@@ -8537,5 +8537,80 @@
   "rr": 10.62,
   "size_pct": 2.6,
   "status": "open"
+ },
+ {
+  "edition_date": "2026-12-13",
+  "close_date": "2026-12-12",
+  "symbol": "LTC",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 39.83,
+  "stop": 31.11,
+  "target": 80.25,
+  "rr": 4.64,
+  "size_pct": 2.3,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-13",
+  "close_date": "2026-12-12",
+  "symbol": "BCH",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 185.86,
+  "stop": 149.22,
+  "target": 366.13,
+  "rr": 4.92,
+  "size_pct": 2.5,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-13",
+  "close_date": "2026-12-12",
+  "symbol": "AAVE",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 89.02,
+  "stop": 70.77,
+  "target": 187.65,
+  "rr": 5.4,
+  "size_pct": 2.4,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-13",
+  "close_date": "2026-12-12",
+  "symbol": "PEPE",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 3.53e-06,
+  "stop": 2.52e-06,
+  "target": 5.68e-06,
+  "rr": 2.13,
+  "size_pct": 1.7,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-13",
+  "close_date": "2026-12-12",
+  "symbol": "QNT",
+  "kind": "cut",
+  "detectors": [
+   "volume_expansion"
+  ],
+  "entry": 123.05,
+  "stop": 106.82,
+  "target": 372.0,
+  "rr": 15.34,
+  "size_pct": 3.8,
+  "status": "open"
  }
 ]

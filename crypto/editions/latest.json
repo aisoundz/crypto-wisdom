@@ -1,22 +1,22 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-12",
- "close_date": "2026-12-11",
- "day": 66,
+ "edition_date": "2026-12-13",
+ "close_date": "2026-12-12",
+ "day": 67,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
   "scanned": 50,
-  "fired": 11,
+  "fired": 5,
   "cleared": 0,
-  "cut": 11,
+  "cut": 5,
   "unavailable": 0
  },
  "checks": [
   {
    "key": "confluence",
    "label": "Two detectors agree",
-   "fell": 11
+   "fell": 5
   },
   {
    "key": "regime",
@@ -52,6 +52,13 @@
  "cards": [],
  "cut": [
   {
+   "symbol": "QNT",
+   "reason": "Single detector",
+   "detectors": [
+    "Volume expansion"
+   ]
+  },
+  {
    "symbol": "LTC",
    "reason": "Single detector",
    "detectors": [
@@ -59,35 +66,7 @@
    ]
   },
   {
-   "symbol": "XLM",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "ALGO",
-   "reason": "Single detector",
-   "detectors": [
-    "Volume expansion"
-   ]
-  },
-  {
    "symbol": "AAVE",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "ENA",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "BCH",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -101,28 +80,7 @@
    ]
   },
   {
-   "symbol": "COMP",
-   "reason": "Single detector",
-   "detectors": [
-    "Volume expansion"
-   ]
-  },
-  {
-   "symbol": "TON",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "BONK",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "SHIB",
+   "symbol": "BCH",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -130,9 +88,9 @@
   }
  ],
  "market": {
-  "btc_close": 46934.52,
-  "btc_7d": 3.31,
-  "btc_sma50": 65665.34,
+  "btc_close": 47606.49,
+  "btc_7d": 10.66,
+  "btc_sma50": 64996.07,
   "btc_uptrend": false
  },
  "record": {
@@ -146,11 +104,11 @@
    "resolved": 363,
    "avg_r": -0.72,
    "ambiguous": 0,
-   "open": 155
+   "open": 160
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-12T05:46:00+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-12.png"
+ "generated_at": "2026-12-13T04:18:16+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-13.png"
 }
