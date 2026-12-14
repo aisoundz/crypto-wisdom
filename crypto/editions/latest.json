@@ -1,22 +1,22 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-13",
- "close_date": "2026-12-12",
- "day": 67,
+ "edition_date": "2026-12-14",
+ "close_date": "2026-12-13",
+ "day": 68,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
   "scanned": 50,
-  "fired": 5,
+  "fired": 3,
   "cleared": 0,
-  "cut": 5,
+  "cut": 3,
   "unavailable": 0
  },
  "checks": [
   {
    "key": "confluence",
    "label": "Two detectors agree",
-   "fell": 5
+   "fell": 3
   },
   {
    "key": "regime",
@@ -52,13 +52,6 @@
  "cards": [],
  "cut": [
   {
-   "symbol": "QNT",
-   "reason": "Single detector",
-   "detectors": [
-    "Volume expansion"
-   ]
-  },
-  {
    "symbol": "LTC",
    "reason": "Single detector",
    "detectors": [
@@ -66,31 +59,24 @@
    ]
   },
   {
-   "symbol": "AAVE",
+   "symbol": "ENA",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
    ]
   },
   {
-   "symbol": "PEPE",
+   "symbol": "ETC",
    "reason": "Single detector",
    "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "BCH",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
+    "Volume expansion"
    ]
   }
  ],
  "market": {
-  "btc_close": 47606.49,
-  "btc_7d": 10.66,
-  "btc_sma50": 64996.07,
+  "btc_close": 47568.4,
+  "btc_7d": 2.54,
+  "btc_sma50": 64332.05,
   "btc_uptrend": false
  },
  "record": {
@@ -101,14 +87,14 @@
    "open": 0
   },
   "cut": {
-   "resolved": 363,
+   "resolved": 365,
    "avg_r": -0.72,
    "ambiguous": 0,
-   "open": 160
+   "open": 161
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-13T04:18:16+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-13.png"
+ "generated_at": "2026-12-14T03:43:07+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-14.png"
 }

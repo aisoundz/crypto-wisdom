@@ -5716,7 +5716,9 @@
   "target": 0.14323,
   "rr": 2.57,
   "size_pct": 2.4,
-  "status": "open"
+  "status": "time",
+  "r": -0.05,
+  "resolved": "2026-12-13"
  },
  {
   "edition_date": "2026-12-04",
@@ -6022,7 +6024,9 @@
   "target": 1693.01,
   "rr": 2.68,
   "size_pct": 1.7,
-  "status": "open"
+  "status": "time",
+  "r": -0.79,
+  "resolved": "2026-12-13"
  },
  {
   "edition_date": "2026-12-05",
@@ -8611,6 +8615,51 @@
   "target": 372.0,
   "rr": 15.34,
   "size_pct": 3.8,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-14",
+  "close_date": "2026-12-13",
+  "symbol": "LTC",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 40.025,
+  "stop": 31.11,
+  "target": 80.25,
+  "rr": 4.51,
+  "size_pct": 2.2,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-14",
+  "close_date": "2026-12-13",
+  "symbol": "ETC",
+  "kind": "cut",
+  "detectors": [
+   "volume_expansion"
+  ],
+  "entry": 4.941,
+  "stop": 3.96,
+  "target": 10.401,
+  "rr": 5.57,
+  "size_pct": 2.5,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-14",
+  "close_date": "2026-12-13",
+  "symbol": "ENA",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.10089,
+  "stop": 0.07772,
+  "target": 0.2945,
+  "rr": 8.36,
+  "size_pct": 2.2,
   "status": "open"
  }
 ]
