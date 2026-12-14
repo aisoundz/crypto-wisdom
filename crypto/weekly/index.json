@@ -1,5 +1,12 @@
 [
  {
+  "week_start": "2026-12-08",
+  "week_end": "2026-12-14",
+  "editions": 7,
+  "fired": 87,
+  "cleared": 0
+ },
+ {
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
   "editions": 7,
