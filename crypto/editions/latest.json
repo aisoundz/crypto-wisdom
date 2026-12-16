@@ -1,8 +1,8 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-15",
- "close_date": "2026-12-14",
- "day": 69,
+ "edition_date": "2026-12-16",
+ "close_date": "2026-12-15",
+ "day": 70,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
@@ -16,12 +16,12 @@
   {
    "key": "confluence",
    "label": "Two detectors agree",
-   "fell": 5
+   "fell": 4
   },
   {
    "key": "regime",
    "label": "BTC is in an uptrend",
-   "fell": 0
+   "fell": 1
   },
   {
    "key": "liquidity",
@@ -52,6 +52,14 @@
  "cards": [],
  "cut": [
   {
+   "symbol": "ALGO",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Volume expansion",
+    "Strength vs BTC"
+   ]
+  },
+  {
    "symbol": "HYPE",
    "reason": "Single detector",
    "detectors": [
@@ -66,14 +74,7 @@
    ]
   },
   {
-   "symbol": "AAVE",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "ENA",
+   "symbol": "UNI",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -88,9 +89,9 @@
   }
  ],
  "market": {
-  "btc_close": 45702.56,
-  "btc_7d": -3.58,
-  "btc_sma50": 63645.03,
+  "btc_close": 44237.8,
+  "btc_7d": -6.44,
+  "btc_sma50": 62929.61,
   "btc_uptrend": false
  },
  "record": {
@@ -101,14 +102,14 @@
    "open": 0
   },
   "cut": {
-   "resolved": 384,
-   "avg_r": -0.7,
+   "resolved": 422,
+   "avg_r": -0.66,
    "ambiguous": 0,
-   "open": 147
+   "open": 114
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-15T09:59:02+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-15.png"
+ "generated_at": "2026-12-16T05:52:21+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-16.png"
 }
