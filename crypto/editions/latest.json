@@ -1,22 +1,22 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-18",
- "close_date": "2026-12-17",
- "day": 72,
+ "edition_date": "2026-12-19",
+ "close_date": "2026-12-18",
+ "day": 73,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
   "scanned": 50,
-  "fired": 26,
+  "fired": 23,
   "cleared": 0,
-  "cut": 26,
+  "cut": 23,
   "unavailable": 0
  },
  "checks": [
   {
    "key": "confluence",
    "label": "Two detectors agree",
-   "fell": 23
+   "fell": 20
   },
   {
    "key": "regime",
@@ -52,10 +52,10 @@
  "cards": [],
  "cut": [
   {
-   "symbol": "AAVE",
+   "symbol": "PEPE",
    "reason": "BTC below its 50-day average",
    "detectors": [
-    "Volume expansion",
+    "Range breakout",
     "Strength vs BTC"
    ]
   },
@@ -68,10 +68,17 @@
    ]
   },
   {
-   "symbol": "ALGO",
+   "symbol": "BONK",
    "reason": "BTC below its 50-day average",
    "detectors": [
     "Volume expansion",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "ETH",
+   "reason": "Single detector",
+   "detectors": [
     "Strength vs BTC"
    ]
   },
@@ -104,13 +111,6 @@
    ]
   },
   {
-   "symbol": "XLM",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
    "symbol": "UNI",
    "reason": "Single detector",
    "detectors": [
@@ -118,21 +118,7 @@
    ]
   },
   {
-   "symbol": "HBAR",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "PEPE",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "QNT",
+   "symbol": "AAVE",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -146,42 +132,14 @@
    ]
   },
   {
-   "symbol": "FET",
+   "symbol": "ALGO",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
    ]
   },
   {
-   "symbol": "DOT",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "WIF",
-   "reason": "Single detector",
-   "detectors": [
-    "Volume expansion"
-   ]
-  },
-  {
-   "symbol": "CRV",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "FIL",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "TON",
+   "symbol": "QNT",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -195,28 +153,35 @@
    ]
   },
   {
-   "symbol": "BONK",
+   "symbol": "DOT",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
    ]
   },
   {
-   "symbol": "LDO",
+   "symbol": "FIL",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
    ]
   },
   {
-   "symbol": "COMP",
+   "symbol": "APT",
    "reason": "Single detector",
    "detectors": [
-    "Volume expansion"
+    "Strength vs BTC"
    ]
   },
   {
-   "symbol": "IMX",
+   "symbol": "TIA",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "SEI",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -235,12 +200,26 @@
    "detectors": [
     "Strength vs BTC"
    ]
+  },
+  {
+   "symbol": "LDO",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "IMX",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
   }
  ],
  "market": {
-  "btc_close": 44770.85,
-  "btc_7d": -4.51,
-  "btc_sma50": 61463.7,
+  "btc_close": 45696.65,
+  "btc_7d": -2.64,
+  "btc_sma50": 60822.03,
   "btc_uptrend": false
  },
  "record": {
@@ -251,14 +230,14 @@
    "open": 0
   },
   "cut": {
-   "resolved": 469,
-   "avg_r": -0.61,
+   "resolved": 492,
+   "avg_r": -0.58,
    "ambiguous": 0,
    "open": 118
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-18T13:10:52+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-18.png"
+ "generated_at": "2026-12-19T13:11:23+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-19.png"
 }
