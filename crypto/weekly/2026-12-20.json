@@ -1,0 +1,153 @@
+{
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "editions": 7,
+ "quiet_days": 7,
+ "scanned_avg": 50,
+ "fired": 120,
+ "cleared": 0,
+ "cut": 120,
+ "days": [
+  {
+   "date": "2026-12-14",
+   "day": 68,
+   "fired": 3,
+   "cleared": 0,
+   "symbols": []
+  },
+  {
+   "date": "2026-12-15",
+   "day": 69,
+   "fired": 5,
+   "cleared": 0,
+   "symbols": []
+  },
+  {
+   "date": "2026-12-16",
+   "day": 70,
+   "fired": 5,
+   "cleared": 0,
+   "symbols": []
+  },
+  {
+   "date": "2026-12-17",
+   "day": 71,
+   "fired": 25,
+   "cleared": 0,
+   "symbols": []
+  },
+  {
+   "date": "2026-12-18",
+   "day": 72,
+   "fired": 26,
+   "cleared": 0,
+   "symbols": []
+  },
+  {
+   "date": "2026-12-19",
+   "day": 73,
+   "fired": 23,
+   "cleared": 0,
+   "symbols": []
+  },
+  {
+   "date": "2026-12-20",
+   "day": 74,
+   "fired": 33,
+   "cleared": 0,
+   "symbols": []
+  }
+ ],
+ "published": [],
+ "resolved_published": [],
+ "resolved_cut": {
+  "count": 141,
+  "avg_r": -0.14
+ },
+ "checks": [
+  {
+   "key": "confluence",
+   "label": "Two detectors agree",
+   "fell": 109
+  },
+  {
+   "key": "regime",
+   "label": "BTC is in an uptrend",
+   "fell": 11
+  },
+  {
+   "key": "liquidity",
+   "label": "Enough volume to trade",
+   "fell": 0
+  },
+  {
+   "key": "stop",
+   "label": "The stop can survive noise",
+   "fell": 0
+  },
+  {
+   "key": "target",
+   "label": "The target is a level we found",
+   "fell": 0
+  },
+  {
+   "key": "reward",
+   "label": "The reward covers the risk",
+   "fell": 0
+  },
+  {
+   "key": "cooldown",
+   "label": "Not on cooldown",
+   "fell": 0
+  }
+ ],
+ "top_reasons": [
+  [
+   "Single detector",
+   109
+  ],
+  [
+   "BTC below its 50-day average",
+   11
+  ]
+ ],
+ "most_active": [
+  [
+   "LTC",
+   7
+  ],
+  [
+   "ENA",
+   6
+  ],
+  [
+   "HYPE",
+   6
+  ],
+  [
+   "DOT",
+   6
+  ],
+  [
+   "ETC",
+   5
+  ]
+ ],
+ "record": {
+  "published": {
+   "resolved": 0,
+   "avg_r": null,
+   "ambiguous": 0,
+   "open": 0
+  },
+  "cut": {
+   "resolved": 506,
+   "avg_r": -0.56,
+   "ambiguous": 0,
+   "open": 137
+  },
+  "min_n_to_report": 30
+ },
+ "window_day": 74,
+ "window_days": 90
+}
