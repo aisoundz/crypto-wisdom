@@ -48,6 +48,10 @@ jobs:
         # source, and that CORS has no wildcard.
         run: node proxy/test_worker_contract.mjs
 
+      - name: Crypto Cut list check
+        # One fake signup stopped every Crypto Cut email from 14 to 21 Dec 2026.
+        run: python3 crypto/test_send_list_check.py
+
       - name: Pages parse
         # The composer was unreachable behind the fixed nav for an unknown
         # length of time. This will not catch a layout bug, but it does catch

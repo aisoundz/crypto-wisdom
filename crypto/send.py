@@ -63,12 +63,46 @@ def send_telegram(token, chat, png, caption, text):
     http(api + "/sendMessage", payload, {"Content-Type": "application/json"})
 
 
+# RFC 2606 / 6761 names. No real reader can receive mail at any of these, and
+# Resend refuses the WHOLE broadcast if one contact is on one: a single fake
+# signup stopped every email from 14 to 21 Dec 2026.
+RESERVED = ("example.com", "example.net", "example.org", "test", "example", "invalid", "localhost")
+
+
+def is_reserved(email):
+    host = str(email or "").rsplit("@", 1)[-1].lower().rstrip(".")
+    return any(host == d or host.endswith("." + d) for d in RESERVED)
+
+
+def drop_reserved(key, segment):
+    """Take reserved-domain contacts off this list. Returns how many.
+
+    Removes them from the segment only; the contact record itself is kept. Never
+    raises: if the check fails, the send is still attempted. Prints a count and
+    never an address, because this repository's logs are public.
+    """
+    h = {"Authorization": f"Bearer {key}", "User-Agent": "crypto-cut/1.0"}
+    n = 0
+    try:
+        rows = http(f"https://api.resend.com/audiences/{segment}/contacts", None, h, "GET", 2).get("data") or []
+        for c in rows:
+            if is_reserved(c.get("email")):
+                http(f"https://api.resend.com/contacts/{c['id']}/segments/{segment}", None, h, "DELETE", 2)
+                n += 1
+    except Exception as ex:  # noqa: BLE001
+        print(f"list check: could not finish ({type(ex).__name__}), sending anyway")
+    if n:
+        print(f"list check: removed {n} test address(es) from the list")
+    return n
+
+
 def send_email(key, segment, sender, subject, html_body, text_body, name):
     h = {"Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": "crypto-cut/1.0"}
     payload = {"segment_id": segment, "from": sender, "subject": subject,
                "html": html_body, "text": text_body, "name": name}
     if env("CRYPTO_REPLY_TO"):
         payload["reply_to"] = env("CRYPTO_REPLY_TO")
+    drop_reserved(key, segment)
     b = http("https://api.resend.com/broadcasts", json.dumps(payload).encode(), h, "POST")
     http(f"https://api.resend.com/broadcasts/{b['id']}/send", b"{}", h, "POST")
     return b["id"]
