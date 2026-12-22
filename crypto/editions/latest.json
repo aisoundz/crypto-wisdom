@@ -1,22 +1,22 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-21",
- "close_date": "2026-12-20",
- "day": 75,
+ "edition_date": "2026-12-22",
+ "close_date": "2026-12-21",
+ "day": 76,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
   "scanned": 50,
-  "fired": 22,
+  "fired": 23,
   "cleared": 0,
-  "cut": 22,
+  "cut": 23,
   "unavailable": 0
  },
  "checks": [
   {
    "key": "confluence",
    "label": "Two detectors agree",
-   "fell": 22
+   "fell": 23
   },
   {
    "key": "regime",
@@ -94,6 +94,13 @@
    ]
   },
   {
+   "symbol": "AAVE",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
    "symbol": "LINK",
    "reason": "Single detector",
    "detectors": [
@@ -101,7 +108,7 @@
    ]
   },
   {
-   "symbol": "ENA",
+   "symbol": "DOGE",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -129,14 +136,14 @@
    ]
   },
   {
-   "symbol": "AAVE",
+   "symbol": "ENA",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
    ]
   },
   {
-   "symbol": "AVAX",
+   "symbol": "INJ",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -157,7 +164,7 @@
    ]
   },
   {
-   "symbol": "DOT",
+   "symbol": "LDO",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -171,13 +178,6 @@
    ]
   },
   {
-   "symbol": "BONK",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
    "symbol": "APT",
    "reason": "Single detector",
    "detectors": [
@@ -185,21 +185,28 @@
    ]
   },
   {
-   "symbol": "SEI",
+   "symbol": "BONK",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
    ]
   },
   {
-   "symbol": "TIA",
+   "symbol": "ETC",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
    ]
   },
   {
-   "symbol": "LDO",
+   "symbol": "XTZ",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "SNX",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -207,9 +214,9 @@
   }
  ],
  "market": {
-  "btc_close": 46402.85,
-  "btc_7d": -2.45,
-  "btc_sma50": 59598.9,
+  "btc_close": 44995.99,
+  "btc_7d": -1.55,
+  "btc_sma50": 58934.21,
   "btc_uptrend": false
  },
  "record": {
@@ -220,14 +227,14 @@
    "open": 0
   },
   "cut": {
-   "resolved": 511,
+   "resolved": 529,
    "avg_r": -0.55,
    "ambiguous": 0,
-   "open": 154
+   "open": 159
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-21T13:11:16+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-21.png"
+ "generated_at": "2026-12-22T13:11:16+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-22.png"
 }
