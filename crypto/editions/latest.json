@@ -1,27 +1,27 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-23",
- "close_date": "2026-12-22",
- "day": 77,
+ "edition_date": "2026-12-24",
+ "close_date": "2026-12-23",
+ "day": 78,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
   "scanned": 50,
-  "fired": 12,
+  "fired": 7,
   "cleared": 0,
-  "cut": 12,
+  "cut": 7,
   "unavailable": 0
  },
  "checks": [
   {
    "key": "confluence",
    "label": "Two detectors agree",
-   "fell": 11
+   "fell": 7
   },
   {
    "key": "regime",
    "label": "BTC is in an uptrend",
-   "fell": 1
+   "fell": 0
   },
   {
    "key": "liquidity",
@@ -52,36 +52,7 @@
  "cards": [],
  "cut": [
   {
-   "symbol": "ZEC",
-   "reason": "BTC below its 50-day average",
-   "detectors": [
-    "Volume expansion",
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "HYPE",
-   "reason": "Single detector",
-   "detectors": [
-    "Range breakout"
-   ]
-  },
-  {
-   "symbol": "ONDO",
-   "reason": "Single detector",
-   "detectors": [
-    "Volume expansion"
-   ]
-  },
-  {
-   "symbol": "LINK",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "DOGE",
+   "symbol": "ETH",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -95,6 +66,13 @@
    ]
   },
   {
+   "symbol": "DOGE",
+   "reason": "Single detector",
+   "detectors": [
+    "Strength vs BTC"
+   ]
+  },
+  {
    "symbol": "ENA",
    "reason": "Single detector",
    "detectors": [
@@ -102,17 +80,17 @@
    ]
   },
   {
-   "symbol": "PEPE",
+   "symbol": "ALGO",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
    ]
   },
   {
-   "symbol": "POL",
+   "symbol": "LDO",
    "reason": "Single detector",
    "detectors": [
-    "Volume expansion"
+    "Strength vs BTC"
    ]
   },
   {
@@ -121,26 +99,12 @@
    "detectors": [
     "Strength vs BTC"
    ]
-  },
-  {
-   "symbol": "OP",
-   "reason": "Single detector",
-   "detectors": [
-    "Volume expansion"
-   ]
-  },
-  {
-   "symbol": "STX",
-   "reason": "Single detector",
-   "detectors": [
-    "Volume expansion"
-   ]
   }
  ],
  "market": {
-  "btc_close": 47976.41,
-  "btc_7d": 8.45,
-  "btc_sma50": 58360.26,
+  "btc_close": 47002.85,
+  "btc_7d": 6.87,
+  "btc_sma50": 57753.58,
   "btc_uptrend": false
  },
  "record": {
@@ -151,14 +115,14 @@
    "open": 0
   },
   "cut": {
-   "resolved": 540,
+   "resolved": 544,
    "avg_r": -0.54,
    "ambiguous": 0,
-   "open": 160
+   "open": 163
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-23T13:11:01+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-23.png"
+ "generated_at": "2026-12-24T13:10:52+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-24.png"
 }

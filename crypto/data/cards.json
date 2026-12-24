@@ -8946,7 +8946,9 @@
   "target": 80.25,
   "rr": 4.51,
   "size_pct": 2.2,
-  "status": "open"
+  "status": "time",
+  "r": 0.25,
+  "resolved": "2026-12-23"
  },
  {
   "edition_date": "2026-12-14",
@@ -8961,7 +8963,9 @@
   "target": 10.401,
   "rr": 5.57,
   "size_pct": 2.5,
-  "status": "open"
+  "status": "time",
+  "r": 0.0,
+  "resolved": "2026-12-23"
  },
  {
   "edition_date": "2026-12-14",
@@ -8976,7 +8980,9 @@
   "target": 0.2945,
   "rr": 8.36,
   "size_pct": 2.2,
-  "status": "open"
+  "status": "time",
+  "r": 1.09,
+  "resolved": "2026-12-23"
  },
  {
   "edition_date": "2026-12-15",
@@ -9886,7 +9892,9 @@
   "target": 0.27235,
   "rr": 16.39,
   "size_pct": 4.0,
-  "status": "open"
+  "status": "stop",
+  "r": -1.0,
+  "resolved": "2026-12-23"
  },
  {
   "edition_date": "2026-12-18",
@@ -11631,6 +11639,111 @@
   "stop": 587.3,
   "target": 1693.2,
   "rr": 4.69,
+  "size_pct": 2.0,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-24",
+  "close_date": "2026-12-23",
+  "symbol": "ETH",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 1524.34,
+  "stop": 1302.68,
+  "target": 2807.1,
+  "rr": 5.79,
+  "size_pct": 3.4,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-24",
+  "close_date": "2026-12-23",
+  "symbol": "DOGE",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.04973,
+  "stop": 0.04255,
+  "target": 0.10589,
+  "rr": 7.82,
+  "size_pct": 3.5,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-24",
+  "close_date": "2026-12-23",
+  "symbol": "UNI",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 4.3494,
+  "stop": 3.67,
+  "target": 10.9321,
+  "rr": 9.69,
+  "size_pct": 3.2,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-24",
+  "close_date": "2026-12-23",
+  "symbol": "FIL",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.4456,
+  "stop": 0.3669,
+  "target": 1.2788,
+  "rr": 10.59,
+  "size_pct": 2.8,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-24",
+  "close_date": "2026-12-23",
+  "symbol": "ALGO",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.10884,
+  "stop": 0.08941,
+  "target": 0.14323,
+  "rr": 1.77,
+  "size_pct": 2.8,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-24",
+  "close_date": "2026-12-23",
+  "symbol": "LDO",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.215,
+  "stop": 0.17629,
+  "target": 0.50665,
+  "rr": 7.53,
+  "size_pct": 2.8,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-24",
+  "close_date": "2026-12-23",
+  "symbol": "ENA",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.12607,
+  "stop": 0.09463,
+  "target": 0.2945,
+  "rr": 5.36,
   "size_pct": 2.0,
   "status": "open"
  }
