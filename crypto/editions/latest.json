@@ -1,22 +1,22 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-24",
- "close_date": "2026-12-23",
- "day": 78,
+ "edition_date": "2026-12-25",
+ "close_date": "2026-12-24",
+ "day": 79,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
   "scanned": 50,
-  "fired": 7,
+  "fired": 6,
   "cleared": 0,
-  "cut": 7,
+  "cut": 6,
   "unavailable": 0
  },
  "checks": [
   {
    "key": "confluence",
    "label": "Two detectors agree",
-   "fell": 7
+   "fell": 6
   },
   {
    "key": "regime",
@@ -52,59 +52,52 @@
  "cards": [],
  "cut": [
   {
-   "symbol": "ETH",
+   "symbol": "ZEC",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
    ]
   },
   {
-   "symbol": "UNI",
+   "symbol": "XRP",
    "reason": "Single detector",
    "detectors": [
-    "Strength vs BTC"
+    "Volume expansion"
    ]
   },
   {
-   "symbol": "DOGE",
+   "symbol": "HYPE",
    "reason": "Single detector",
    "detectors": [
-    "Strength vs BTC"
+    "Range breakout"
    ]
   },
   {
-   "symbol": "ENA",
+   "symbol": "TON",
    "reason": "Single detector",
    "detectors": [
-    "Strength vs BTC"
+    "Volume expansion"
    ]
   },
   {
-   "symbol": "ALGO",
+   "symbol": "APT",
    "reason": "Single detector",
    "detectors": [
-    "Strength vs BTC"
+    "Volume expansion"
    ]
   },
   {
    "symbol": "LDO",
    "reason": "Single detector",
    "detectors": [
-    "Strength vs BTC"
-   ]
-  },
-  {
-   "symbol": "FIL",
-   "reason": "Single detector",
-   "detectors": [
-    "Strength vs BTC"
+    "Volume expansion"
    ]
   }
  ],
  "market": {
-  "btc_close": 47002.85,
-  "btc_7d": 6.87,
-  "btc_sma50": 57753.58,
+  "btc_close": 49181.35,
+  "btc_7d": 9.85,
+  "btc_sma50": 57128.64,
   "btc_uptrend": false
  },
  "record": {
@@ -115,14 +108,14 @@
    "open": 0
   },
   "cut": {
-   "resolved": 544,
-   "avg_r": -0.54,
+   "resolved": 549,
+   "avg_r": -0.53,
    "ambiguous": 0,
-   "open": 163
+   "open": 164
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-24T13:10:52+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-24.png"
+ "generated_at": "2026-12-25T13:11:10+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-25.png"
 }

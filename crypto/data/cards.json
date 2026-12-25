@@ -8997,7 +8997,9 @@
   "target": 1.3066,
   "rr": 9.41,
   "size_pct": 3.3,
-  "status": "open"
+  "status": "time",
+  "r": 0.21,
+  "resolved": "2026-12-24"
  },
  {
   "edition_date": "2026-12-15",
@@ -9012,7 +9014,9 @@
   "target": 80.25,
   "rr": 4.79,
   "size_pct": 2.3,
-  "status": "open"
+  "status": "time",
+  "r": 0.36,
+  "resolved": "2026-12-24"
  },
  {
   "edition_date": "2026-12-15",
@@ -9027,7 +9031,9 @@
   "target": 187.65,
   "rr": 6.36,
   "size_pct": 2.7,
-  "status": "open"
+  "status": "time",
+  "r": 0.48,
+  "resolved": "2026-12-24"
  },
  {
   "edition_date": "2026-12-15",
@@ -9042,7 +9048,9 @@
   "target": 98.01,
   "rr": 5.89,
   "size_pct": 4.8,
-  "status": "open"
+  "status": "time",
+  "r": 1.5,
+  "resolved": "2026-12-24"
  },
  {
   "edition_date": "2026-12-15",
@@ -9057,7 +9065,9 @@
   "target": 0.2945,
   "rr": 9.82,
   "size_pct": 2.5,
-  "status": "open"
+  "status": "time",
+  "r": 1.61,
+  "resolved": "2026-12-24"
  },
  {
   "edition_date": "2026-12-16",
@@ -11745,6 +11755,96 @@
   "target": 0.2945,
   "rr": 5.36,
   "size_pct": 2.0,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-25",
+  "close_date": "2026-12-24",
+  "symbol": "XRP",
+  "kind": "cut",
+  "detectors": [
+   "volume_expansion"
+  ],
+  "entry": 0.8107,
+  "stop": 0.7143,
+  "target": 1.6581,
+  "rr": 8.79,
+  "size_pct": 4.2,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-25",
+  "close_date": "2026-12-24",
+  "symbol": "APT",
+  "kind": "cut",
+  "detectors": [
+   "volume_expansion"
+  ],
+  "entry": 0.3531,
+  "stop": 0.3075,
+  "target": 0.9653,
+  "rr": 13.43,
+  "size_pct": 3.9,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-25",
+  "close_date": "2026-12-24",
+  "symbol": "LDO",
+  "kind": "cut",
+  "detectors": [
+   "volume_expansion"
+  ],
+  "entry": 0.21943,
+  "stop": 0.17629,
+  "target": 0.50665,
+  "rr": 6.66,
+  "size_pct": 2.5,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-25",
+  "close_date": "2026-12-24",
+  "symbol": "HYPE",
+  "kind": "cut",
+  "detectors": [
+   "range_breakout"
+  ],
+  "entry": 70.32,
+  "stop": 59.12,
+  "target": 98.01,
+  "rr": 2.47,
+  "size_pct": 3.1,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-25",
+  "close_date": "2026-12-24",
+  "symbol": "TON",
+  "kind": "cut",
+  "detectors": [
+   "volume_expansion"
+  ],
+  "entry": 0.7398,
+  "stop": 0.6864,
+  "target": 1.7341,
+  "rr": 18.62,
+  "size_pct": 6.9,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-25",
+  "close_date": "2026-12-24",
+  "symbol": "ZEC",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 807.9,
+  "stop": 587.3,
+  "target": 1693.2,
+  "rr": 4.01,
+  "size_pct": 1.8,
   "status": "open"
  }
 ]
