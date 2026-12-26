@@ -9082,7 +9082,9 @@
   "target": 1.3066,
   "rr": 24.3,
   "size_pct": 8.4,
-  "status": "open"
+  "status": "time",
+  "r": 0.86,
+  "resolved": "2026-12-25"
  },
  {
   "edition_date": "2026-12-16",
@@ -9097,7 +9099,9 @@
   "target": 80.25,
   "rr": 4.64,
   "size_pct": 2.4,
-  "status": "open"
+  "status": "time",
+  "r": 0.19,
+  "resolved": "2026-12-25"
  },
  {
   "edition_date": "2026-12-16",
@@ -9112,7 +9116,9 @@
   "target": 10.9321,
   "rr": 47.44,
   "size_pct": 12.6,
-  "status": "open"
+  "status": "time",
+  "r": 4.47,
+  "resolved": "2026-12-25"
  },
  {
   "edition_date": "2026-12-16",
@@ -9128,7 +9134,9 @@
   "target": 0.14323,
   "rr": 4.54,
   "size_pct": 5.1,
-  "status": "open"
+  "status": "time",
+  "r": 1.0,
+  "resolved": "2026-12-25"
  },
  {
   "edition_date": "2026-12-16",
@@ -9143,7 +9151,9 @@
   "target": 98.01,
   "rr": 7.48,
   "size_pct": 6.4,
-  "status": "open"
+  "status": "time",
+  "r": 1.64,
+  "resolved": "2026-12-25"
  },
  {
   "edition_date": "2026-12-17",
@@ -11844,6 +11854,21 @@
   "stop": 587.3,
   "target": 1693.2,
   "rr": 4.01,
+  "size_pct": 1.8,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-26",
+  "close_date": "2026-12-25",
+  "symbol": "ZEC",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 810.37,
+  "stop": 587.3,
+  "target": 1693.2,
+  "rr": 3.96,
   "size_pct": 1.8,
   "status": "open"
  }
