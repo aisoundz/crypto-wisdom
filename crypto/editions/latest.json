@@ -1,8 +1,8 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-26",
- "close_date": "2026-12-25",
- "day": 80,
+ "edition_date": "2026-12-27",
+ "close_date": "2026-12-26",
+ "day": 81,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
@@ -60,9 +60,9 @@
   }
  ],
  "market": {
-  "btc_close": 49873.28,
-  "btc_7d": 9.14,
-  "btc_sma50": 56606.72,
+  "btc_close": 49303.86,
+  "btc_7d": 4.8,
+  "btc_sma50": 56078.18,
   "btc_uptrend": false
  },
  "record": {
@@ -73,14 +73,14 @@
    "open": 0
   },
   "cut": {
-   "resolved": 554,
-   "avg_r": -0.51,
+   "resolved": 574,
+   "avg_r": -0.43,
    "ambiguous": 0,
-   "open": 160
+   "open": 141
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-26T13:10:58+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-26.png"
+ "generated_at": "2026-12-27T13:11:30+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-27.png"
 }
