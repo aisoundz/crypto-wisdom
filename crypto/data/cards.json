@@ -9595,7 +9595,9 @@
   "target": 0.28221,
   "rr": 14.69,
   "size_pct": 6.0,
-  "status": "open"
+  "status": "time",
+  "r": -0.31,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9610,7 +9612,9 @@
   "target": 12.002,
   "rr": 12.21,
   "size_pct": 5.9,
-  "status": "open"
+  "status": "time",
+  "r": -0.41,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9625,7 +9629,9 @@
   "target": 15.769,
   "rr": 11.17,
   "size_pct": 5.0,
-  "status": "open"
+  "status": "time",
+  "r": 0.33,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9640,7 +9646,9 @@
   "target": 1.3066,
   "rr": 12.83,
   "size_pct": 5.0,
-  "status": "open"
+  "status": "time",
+  "r": -0.7,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9655,7 +9663,9 @@
   "target": 80.25,
   "rr": 5.81,
   "size_pct": 3.0,
-  "status": "open"
+  "status": "time",
+  "r": 0.12,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9704,7 +9714,9 @@
   "target": 10.9321,
   "rr": 21.04,
   "size_pct": 6.0,
-  "status": "open"
+  "status": "time",
+  "r": 1.73,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9719,7 +9731,9 @@
   "target": 10.401,
   "rr": 19.22,
   "size_pct": 7.8,
-  "status": "open"
+  "status": "time",
+  "r": 0.53,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9734,7 +9748,9 @@
   "target": 1.2788,
   "rr": 13.18,
   "size_pct": 3.4,
-  "status": "open"
+  "status": "time",
+  "r": -0.04,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9749,7 +9765,9 @@
   "target": 0.25524,
   "rr": 14.82,
   "size_pct": 5.1,
-  "status": "open"
+  "status": "time",
+  "r": -0.32,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9782,7 +9800,9 @@
   "target": 187.65,
   "rr": 11.34,
   "size_pct": 5.4,
-  "status": "open"
+  "status": "time",
+  "r": 0.32,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9798,7 +9818,9 @@
   "target": 0.14323,
   "rr": 3.21,
   "size_pct": 4.0,
-  "status": "open"
+  "status": "time",
+  "r": 0.02,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9813,7 +9835,9 @@
   "target": 0.4155,
   "rr": 18.82,
   "size_pct": 4.3,
-  "status": "open"
+  "status": "time",
+  "r": 0.27,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9828,7 +9852,9 @@
   "target": 0.50665,
   "rr": 11.26,
   "size_pct": 3.8,
-  "status": "open"
+  "status": "time",
+  "r": 0.52,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9877,7 +9903,9 @@
   "target": 5.68e-06,
   "rr": 4.82,
   "size_pct": 4.7,
-  "status": "open"
+  "status": "time",
+  "r": 0.0,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9892,7 +9920,9 @@
   "target": 4.2e-06,
   "rr": 14.31,
   "size_pct": 6.0,
-  "status": "open"
+  "status": "time",
+  "r": -0.13,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9907,7 +9937,9 @@
   "target": 98.01,
   "rr": 6.86,
   "size_pct": 6.0,
-  "status": "open"
+  "status": "time",
+  "r": 1.3,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9922,7 +9954,9 @@
   "target": 1.7341,
   "rr": 14.23,
   "size_pct": 5.5,
-  "status": "open"
+  "status": "time",
+  "r": -0.57,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9937,7 +9971,9 @@
   "target": 0.28,
   "rr": 10.92,
   "size_pct": 3.6,
-  "status": "open"
+  "status": "time",
+  "r": -0.03,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9970,7 +10006,9 @@
   "target": 0.2945,
   "rr": 6.41,
   "size_pct": 2.1,
-  "status": "open"
+  "status": "time",
+  "r": 0.37,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-18",
@@ -9985,7 +10023,9 @@
   "target": 372.0,
   "rr": 36.23,
   "size_pct": 8.2,
-  "status": "open"
+  "status": "time",
+  "r": 0.12,
+  "resolved": "2026-12-27"
  },
  {
   "edition_date": "2026-12-19",
@@ -11924,6 +11964,21 @@
   "stop": 587.3,
   "target": 1693.2,
   "rr": 4.11,
+  "size_pct": 1.9,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-28",
+  "close_date": "2026-12-27",
+  "symbol": "ZEC",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 795.11,
+  "stop": 587.3,
+  "target": 1693.2,
+  "rr": 4.32,
   "size_pct": 1.9,
   "status": "open"
  }
