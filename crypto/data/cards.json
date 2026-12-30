@@ -10434,7 +10434,9 @@
   "target": 2807.1,
   "rr": 4.78,
   "size_pct": 3.0,
-  "status": "open"
+  "status": "time",
+  "r": -0.1,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10449,7 +10451,9 @@
   "target": 124.93,
   "rr": 8.75,
   "size_pct": 4.1,
-  "status": "open"
+  "status": "time",
+  "r": -0.13,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10464,7 +10468,9 @@
   "target": 0.10589,
   "rr": 7.31,
   "size_pct": 3.3,
-  "status": "open"
+  "status": "time",
+  "r": -0.52,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10479,7 +10485,9 @@
   "target": 0.28221,
   "rr": 8.68,
   "size_pct": 3.9,
-  "status": "open"
+  "status": "time",
+  "r": -0.64,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10494,7 +10502,9 @@
   "target": 12.002,
   "rr": 8.05,
   "size_pct": 4.2,
-  "status": "open"
+  "status": "time",
+  "r": -0.89,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10509,7 +10519,9 @@
   "target": 15.769,
   "rr": 6.57,
   "size_pct": 3.3,
-  "status": "open"
+  "status": "time",
+  "r": -0.42,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10541,7 +10553,9 @@
   "target": 80.25,
   "rr": 4.19,
   "size_pct": 2.5,
-  "status": "open"
+  "status": "time",
+  "r": -0.51,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10556,7 +10570,9 @@
   "target": 1.2949,
   "rr": 7.0,
   "size_pct": 3.1,
-  "status": "open"
+  "status": "time",
+  "r": -0.63,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10571,7 +10587,9 @@
   "target": 10.9321,
   "rr": 7.03,
   "size_pct": 2.5,
-  "status": "open"
+  "status": "time",
+  "r": -0.05,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10586,7 +10604,9 @@
   "target": 0.9653,
   "rr": 9.18,
   "size_pct": 2.9,
-  "status": "open"
+  "status": "time",
+  "r": -0.72,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10601,7 +10621,9 @@
   "target": 3.6145,
   "rr": 8.22,
   "size_pct": 3.1,
-  "status": "open"
+  "status": "time",
+  "r": -0.59,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10616,7 +10638,9 @@
   "target": 10.401,
   "rr": 8.33,
   "size_pct": 3.9,
-  "status": "open"
+  "status": "time",
+  "r": -0.59,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10631,7 +10655,9 @@
   "target": 1.2788,
   "rr": 9.13,
   "size_pct": 2.5,
-  "status": "open"
+  "status": "time",
+  "r": -0.3,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10646,7 +10672,9 @@
   "target": 0.25524,
   "rr": 8.97,
   "size_pct": 3.4,
-  "status": "open"
+  "status": "stop",
+  "r": -1.0,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10678,7 +10706,9 @@
   "target": 187.65,
   "rr": 6.75,
   "size_pct": 3.6,
-  "status": "open"
+  "status": "time",
+  "r": -0.44,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10693,7 +10723,9 @@
   "target": 9.4,
   "rr": 7.17,
   "size_pct": 4.3,
-  "status": "open"
+  "status": "time",
+  "r": -0.38,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10708,7 +10740,9 @@
   "target": 0.7866,
   "rr": 12.98,
   "size_pct": 3.1,
-  "status": "open"
+  "status": "time",
+  "r": -0.48,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10723,7 +10757,9 @@
   "target": 0.08667,
   "rr": 15.44,
   "size_pct": 4.4,
-  "status": "open"
+  "status": "time",
+  "r": -0.66,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10738,7 +10774,9 @@
   "target": 2.2271,
   "rr": 7.09,
   "size_pct": 3.5,
-  "status": "open"
+  "status": "time",
+  "r": -0.77,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10753,7 +10791,9 @@
   "target": 0.14323,
   "rr": 2.57,
   "size_pct": 3.5,
-  "status": "open"
+  "status": "time",
+  "r": 0.6,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10785,7 +10825,9 @@
   "target": 0.4155,
   "rr": 12.45,
   "size_pct": 3.1,
-  "status": "open"
+  "status": "time",
+  "r": -0.34,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10800,7 +10842,9 @@
   "target": 0.50665,
   "rr": 5.42,
   "size_pct": 2.2,
-  "status": "open"
+  "status": "time",
+  "r": -0.19,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10833,7 +10877,9 @@
   "target": 5.68e-06,
   "rr": 1.95,
   "size_pct": 2.6,
-  "status": "open"
+  "status": "time",
+  "r": -0.47,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10848,7 +10894,9 @@
   "target": 4.2e-06,
   "rr": 7.17,
   "size_pct": 3.4,
-  "status": "open"
+  "status": "time",
+  "r": -0.53,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10880,7 +10928,9 @@
   "target": 98.01,
   "rr": 3.5,
   "size_pct": 3.7,
-  "status": "open"
+  "status": "time",
+  "r": -0.19,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10895,7 +10945,9 @@
   "target": 0.28,
   "rr": 6.97,
   "size_pct": 2.6,
-  "status": "open"
+  "status": "time",
+  "r": -0.06,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-20",
@@ -10928,7 +10980,9 @@
   "target": 0.2945,
   "rr": 3.94,
   "size_pct": 1.6,
-  "status": "open"
+  "status": "time",
+  "r": -0.4,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-21",
@@ -11095,7 +11149,9 @@
   "target": 0.25524,
   "rr": 9.17,
   "size_pct": 3.5,
-  "status": "open"
+  "status": "stop",
+  "r": -1.0,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-21",
@@ -11425,7 +11481,9 @@
   "target": 0.25524,
   "rr": 16.59,
   "size_pct": 5.7,
-  "status": "open"
+  "status": "stop",
+  "r": -1.0,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-22",
@@ -11966,7 +12024,9 @@
   "target": 1.7341,
   "rr": 18.62,
   "size_pct": 6.9,
-  "status": "open"
+  "status": "stop",
+  "r": -1.0,
+  "resolved": "2026-12-29"
  },
  {
   "edition_date": "2026-12-25",
@@ -12041,6 +12101,53 @@
   "target": 1693.2,
   "rr": 3.81,
   "size_pct": 1.8,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-30",
+  "close_date": "2026-12-29",
+  "symbol": "LDO",
+  "kind": "cut",
+  "detectors": [
+   "relative_strength"
+  ],
+  "entry": 0.21783,
+  "stop": 0.19358,
+  "target": 0.50665,
+  "rr": 11.91,
+  "size_pct": 4.5,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-30",
+  "close_date": "2026-12-29",
+  "symbol": "WIF",
+  "kind": "cut",
+  "detectors": [
+   "volume_expansion",
+   "relative_strength"
+  ],
+  "entry": 0.11776,
+  "stop": 0.10315,
+  "target": 0.28,
+  "rr": 11.1,
+  "size_pct": 4.0,
+  "status": "open"
+ },
+ {
+  "edition_date": "2026-12-30",
+  "close_date": "2026-12-29",
+  "symbol": "ZEC",
+  "kind": "cut",
+  "detectors": [
+   "range_breakout",
+   "relative_strength"
+  ],
+  "entry": 864.9,
+  "stop": 587.3,
+  "target": 1693.2,
+  "rr": 2.98,
+  "size_pct": 1.6,
   "status": "open"
  }
 ]

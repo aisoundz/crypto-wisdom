@@ -1,15 +1,15 @@
 {
  "edition": "The Crypto Cut",
- "edition_date": "2026-12-29",
- "close_date": "2026-12-28",
- "day": 83,
+ "edition_date": "2026-12-30",
+ "close_date": "2026-12-29",
+ "day": 84,
  "window_days": 90,
  "badge": "VALIDATION WINDOW \u00b7 UNPROVEN",
  "counts": {
   "scanned": 50,
-  "fired": 1,
+  "fired": 3,
   "cleared": 0,
-  "cut": 1,
+  "cut": 3,
   "unavailable": 0
  },
  "checks": [
@@ -21,7 +21,7 @@
   {
    "key": "regime",
    "label": "BTC is in an uptrend",
-   "fell": 0
+   "fell": 2
   },
   {
    "key": "liquidity",
@@ -53,6 +53,22 @@
  "cut": [
   {
    "symbol": "ZEC",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Range breakout",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "WIF",
+   "reason": "BTC below its 50-day average",
+   "detectors": [
+    "Volume expansion",
+    "Strength vs BTC"
+   ]
+  },
+  {
+   "symbol": "LDO",
    "reason": "Single detector",
    "detectors": [
     "Strength vs BTC"
@@ -60,9 +76,9 @@
   }
  ],
  "market": {
-  "btc_close": 48964.52,
-  "btc_7d": 8.82,
-  "btc_sma50": 55032.29,
+  "btc_close": 48029.25,
+  "btc_7d": 0.11,
+  "btc_sma50": 54487.69,
   "btc_uptrend": false
  },
  "record": {
@@ -73,14 +89,14 @@
    "open": 0
   },
   "cut": {
-   "resolved": 617,
+   "resolved": 647,
    "avg_r": -0.41,
    "ambiguous": 0,
-   "open": 100
+   "open": 73
   },
   "min_n_to_report": 30
  },
  "unavailable": {},
- "generated_at": "2026-12-29T00:16:41+00:00",
- "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-29.png"
+ "generated_at": "2026-12-30T13:11:11+00:00",
+ "card_image": "https://cryptowisdom.io/crypto/editions/2026-12-30.png"
 }
